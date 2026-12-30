@@ -1,6 +1,6 @@
 {
   "name": "월보장",
-  "updated_at": "2026-12-30 16:17",
+  "updated_at": "2026-12-30 23:38",
   "source": "pickle-mini-app:1f01c7df-913a-42be-a196-a318d91af017",
   "channels": [
     {
@@ -33,7 +33,7 @@
       "type": "blog",
       "slug": "happy1212554",
       "url": "https://blog.naver.com/happy1212554",
-      "recent_count": 11
+      "recent_count": 21
     },
     {
       "id": 5,
@@ -57,14 +57,14 @@
       "type": "blog",
       "slug": "steal1-",
       "url": "https://blog.naver.com/steal1-",
-      "recent_count": 21
+      "recent_count": 22
     }
   ],
   "keywords": [
     {
       "id": 10,
       "keyword": "군산누수",
-      "checked_at": "2026-12-30 16:17",
+      "checked_at": "2026-12-30 23:37",
       "total": 9,
       "hits": [
         {
@@ -76,15 +76,13 @@
           "title": "전주 익산 군산 누수 탐지 물샘 원인과 점검 방법",
           "url": "https://cafe.naver.com/greengrvlr/345",
           "post_id": "345",
-          "in_recent30": null,
           "count": 1,
           "posts": [
             {
               "rank": 2,
               "post_id": "345",
               "title": "전주 익산 군산 누수 탐지 물샘 원인과 점검 방법",
-              "url": "https://cafe.naver.com/greengrvlr/345",
-              "in_recent30": null
+              "url": "https://cafe.naver.com/greengrvlr/345"
             }
           ]
         },
@@ -97,15 +95,13 @@
           "title": "전주 익산 군산 누수 탐지, 물샘 증상과 원인 확인",
           "url": "https://cafe.naver.com/sdw3651/3081",
           "post_id": "3081",
-          "in_recent30": null,
           "count": 1,
           "posts": [
             {
               "rank": 3,
               "post_id": "3081",
               "title": "전주 익산 군산 누수 탐지, 물샘 증상과 원인 확인",
-              "url": "https://cafe.naver.com/sdw3651/3081",
-              "in_recent30": null
+              "url": "https://cafe.naver.com/sdw3651/3081"
             }
           ]
         }
@@ -114,7 +110,7 @@
     {
       "id": 9,
       "keyword": "익산누수",
-      "checked_at": "2026-12-30 16:17",
+      "checked_at": "2026-12-30 23:37",
       "total": 13,
       "hits": [
         {
@@ -122,19 +118,17 @@
           "label": "자영업자 경제 이야기",
           "kind": "cafe",
           "slug": "greengrvlr",
-          "rank": 2,
+          "rank": 1,
           "title": "전주 익산 군산 누수 탐지 물샘 원인과 점검 방법",
           "url": "https://cafe.naver.com/greengrvlr/345",
           "post_id": "345",
-          "in_recent30": null,
           "count": 1,
           "posts": [
             {
-              "rank": 2,
+              "rank": 1,
               "post_id": "345",
               "title": "전주 익산 군산 누수 탐지 물샘 원인과 점검 방법",
-              "url": "https://cafe.naver.com/greengrvlr/345",
-              "in_recent30": null
+              "url": "https://cafe.naver.com/greengrvlr/345"
             }
           ]
         },
@@ -143,19 +137,17 @@
           "label": "생활의 인테리어",
           "kind": "cafe",
           "slug": "sdw3651",
-          "rank": 3,
+          "rank": 2,
           "title": "전주 익산 군산 누수 탐지, 물샘 증상과 원인 확인",
           "url": "https://cafe.naver.com/sdw3651/3081",
           "post_id": "3081",
-          "in_recent30": null,
           "count": 1,
           "posts": [
             {
-              "rank": 3,
+              "rank": 2,
               "post_id": "3081",
               "title": "전주 익산 군산 누수 탐지, 물샘 증상과 원인 확인",
-              "url": "https://cafe.naver.com/sdw3651/3081",
-              "in_recent30": null
+              "url": "https://cafe.naver.com/sdw3651/3081"
             }
           ]
         }
@@ -164,48 +156,44 @@
     {
       "id": 8,
       "keyword": "전주누수",
-      "checked_at": "2026-12-30 16:17",
+      "checked_at": "2026-12-30 23:37",
       "total": 13,
       "hits": [
-        {
-          "channel_id": 4,
-          "label": "생활의 인테리어",
-          "kind": "cafe",
-          "slug": "sdw3651",
-          "rank": 3,
-          "title": "전주 익산 군산 누수 탐지, 물샘 증상과 원인 확인",
-          "url": "https://cafe.naver.com/sdw3651/3081",
-          "post_id": "3081",
-          "in_recent30": null,
-          "count": 1,
-          "posts": [
-            {
-              "rank": 3,
-              "post_id": "3081",
-              "title": "전주 익산 군산 누수 탐지, 물샘 증상과 원인 확인",
-              "url": "https://cafe.naver.com/sdw3651/3081",
-              "in_recent30": null
-            }
-          ]
-        },
         {
           "channel_id": 7,
           "label": "해진",
           "kind": "blog",
           "slug": "haejininvest",
-          "rank": 5,
+          "rank": 3,
           "title": "전주 누수 탐지로 알아낸 난방배관 누수 원인",
           "url": "https://m.blog.naver.com/haejininvest/224535592414",
           "post_id": "224535592414",
-          "in_recent30": true,
           "count": 1,
           "posts": [
             {
-              "rank": 5,
+              "rank": 3,
               "post_id": "224535592414",
               "title": "전주 누수 탐지로 알아낸 난방배관 누수 원인",
-              "url": "https://m.blog.naver.com/haejininvest/224535592414",
-              "in_recent30": true
+              "url": "https://m.blog.naver.com/haejininvest/224535592414"
+            }
+          ]
+        },
+        {
+          "channel_id": 4,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "전주 익산 군산 누수 탐지, 물샘 증상과 원인 확인",
+          "url": "https://cafe.naver.com/sdw3651/3081",
+          "post_id": "3081",
+          "count": 1,
+          "posts": [
+            {
+              "rank": 4,
+              "post_id": "3081",
+              "title": "전주 익산 군산 누수 탐지, 물샘 증상과 원인 확인",
+              "url": "https://cafe.naver.com/sdw3651/3081"
             }
           ]
         },
@@ -218,15 +206,13 @@
           "title": "전주 익산 군산 누수 탐지 물샘 원인과 점검 방법",
           "url": "https://cafe.naver.com/greengrvlr/345",
           "post_id": "345",
-          "in_recent30": null,
           "count": 1,
           "posts": [
             {
               "rank": 9,
               "post_id": "345",
               "title": "전주 익산 군산 누수 탐지 물샘 원인과 점검 방법",
-              "url": "https://cafe.naver.com/greengrvlr/345",
-              "in_recent30": null
+              "url": "https://cafe.naver.com/greengrvlr/345"
             }
           ]
         }
@@ -235,7 +221,7 @@
     {
       "id": 7,
       "keyword": "부산누수",
-      "checked_at": "2026-12-30 16:17",
+      "checked_at": "2026-12-30 23:37",
       "total": 13,
       "hits": [
         {
@@ -243,19 +229,17 @@
           "label": "자영업자 경제 이야기",
           "kind": "cafe",
           "slug": "greengrvlr",
-          "rank": 3,
+          "rank": 2,
           "title": "부산 누수 탐지 아래집 천장 물샘 해결 후기",
           "url": "https://cafe.naver.com/greengrvlr/565",
           "post_id": "565",
-          "in_recent30": null,
           "count": 1,
           "posts": [
             {
-              "rank": 3,
+              "rank": 2,
               "post_id": "565",
               "title": "부산 누수 탐지 아래집 천장 물샘 해결 후기",
-              "url": "https://cafe.naver.com/greengrvlr/565",
-              "in_recent30": null
+              "url": "https://cafe.naver.com/greengrvlr/565"
             }
           ]
         }
@@ -264,7 +248,7 @@
     {
       "id": 6,
       "keyword": "김해누수",
-      "checked_at": "2026-12-30 16:17",
+      "checked_at": "2026-12-30 23:38",
       "total": 13,
       "hits": [
         {
@@ -272,19 +256,17 @@
           "label": "자영업자 경제 이야기",
           "kind": "cafe",
           "slug": "greengrvlr",
-          "rank": 4,
+          "rank": 3,
           "title": "김해 누수 탐지 소변기막힘 절차 방법 절차는",
           "url": "https://cafe.naver.com/greengrvlr/568",
           "post_id": "568",
-          "in_recent30": null,
           "count": 1,
           "posts": [
             {
-              "rank": 4,
+              "rank": 3,
               "post_id": "568",
               "title": "김해 누수 탐지 소변기막힘 절차 방법 절차는",
-              "url": "https://cafe.naver.com/greengrvlr/568",
-              "in_recent30": null
+              "url": "https://cafe.naver.com/greengrvlr/568"
             }
           ]
         }
@@ -293,8 +275,8 @@
     {
       "id": 5,
       "keyword": "익산하수구막힘",
-      "checked_at": "2026-12-30 16:17",
-      "total": 17,
+      "checked_at": "2026-12-30 23:38",
+      "total": 16,
       "hits": [
         {
           "channel_id": 8,
@@ -305,15 +287,13 @@
           "title": "전주 익산 군산 하수구막힘 업체 고르는 법",
           "url": "https://m.blog.naver.com/steal1-/224529621100",
           "post_id": "224529621100",
-          "in_recent30": true,
           "count": 1,
           "posts": [
             {
               "rank": 2,
               "post_id": "224529621100",
               "title": "전주 익산 군산 하수구막힘 업체 고르는 법",
-              "url": "https://m.blog.naver.com/steal1-/224529621100",
-              "in_recent30": true
+              "url": "https://m.blog.naver.com/steal1-/224529621100"
             }
           ]
         }
@@ -322,8 +302,8 @@
     {
       "id": 4,
       "keyword": "군산하수구막힘",
-      "checked_at": "2026-12-30 16:17",
-      "total": 6,
+      "checked_at": "2026-12-30 23:38",
+      "total": 10,
       "hits": [
         {
           "channel_id": 8,
@@ -334,15 +314,13 @@
           "title": "전주 익산 군산 하수구막힘 업체 고르는 법",
           "url": "https://m.blog.naver.com/steal1-/224529621100",
           "post_id": "224529621100",
-          "in_recent30": true,
           "count": 1,
           "posts": [
             {
               "rank": 2,
               "post_id": "224529621100",
               "title": "전주 익산 군산 하수구막힘 업체 고르는 법",
-              "url": "https://m.blog.naver.com/steal1-/224529621100",
-              "in_recent30": true
+              "url": "https://m.blog.naver.com/steal1-/224529621100"
             }
           ]
         }
@@ -351,27 +329,25 @@
     {
       "id": 3,
       "keyword": "전주하수구막힘",
-      "checked_at": "2026-12-30 16:17",
-      "total": 19,
+      "checked_at": "2026-12-30 23:38",
+      "total": 20,
       "hits": [
         {
           "channel_id": 8,
           "label": "스틸",
           "kind": "blog",
           "slug": "steal1-",
-          "rank": 5,
+          "rank": 2,
           "title": "전주 익산 군산 하수구막힘 업체 고르는 법",
           "url": "https://m.blog.naver.com/steal1-/224529621100",
           "post_id": "224529621100",
-          "in_recent30": true,
           "count": 1,
           "posts": [
             {
-              "rank": 5,
+              "rank": 2,
               "post_id": "224529621100",
               "title": "전주 익산 군산 하수구막힘 업체 고르는 법",
-              "url": "https://m.blog.naver.com/steal1-/224529621100",
-              "in_recent30": true
+              "url": "https://m.blog.naver.com/steal1-/224529621100"
             }
           ]
         }
@@ -380,8 +356,8 @@
     {
       "id": 2,
       "keyword": "김해하수구막힘",
-      "checked_at": "2026-12-30 16:17",
-      "total": 10,
+      "checked_at": "2026-12-30 23:38",
+      "total": 11,
       "hits": [
         {
           "channel_id": 4,
@@ -392,15 +368,13 @@
           "title": "김해 하수구막힘 , 싱크대 배관 역류 원인과 해결 과정",
           "url": "https://cafe.naver.com/sdw3651/3365",
           "post_id": "3365",
-          "in_recent30": null,
           "count": 1,
           "posts": [
             {
               "rank": 5,
               "post_id": "3365",
               "title": "김해 하수구막힘 , 싱크대 배관 역류 원인과 해결 과정",
-              "url": "https://cafe.naver.com/sdw3651/3365",
-              "in_recent30": null
+              "url": "https://cafe.naver.com/sdw3651/3365"
             }
           ]
         }
@@ -409,34 +383,25 @@
     {
       "id": 1,
       "keyword": "부산하수구막힘",
-      "checked_at": "2026-12-30 16:17",
-      "total": 21,
+      "checked_at": "2026-12-30 23:38",
+      "total": 9,
       "hits": [
         {
           "channel_id": 1,
           "label": "이웃블",
           "kind": "blog",
           "slug": "happy1212554",
-          "rank": 1,
-          "title": "부산하수구막힘 세탁기 탈수 때 세탁실 바닥이 젖는 이유",
-          "url": "https://m.blog.naver.com/happy1212554/224536365999",
-          "post_id": "224536365999",
-          "in_recent30": true,
-          "count": 2,
+          "rank": 2,
+          "title": "부산하수구막힘 커피 찌꺼기와 미세한 음식물 관리법",
+          "url": "https://m.blog.naver.com/happy1212554/224536344056",
+          "post_id": "224536344056",
+          "count": 1,
           "posts": [
             {
-              "rank": 1,
-              "post_id": "224536365999",
-              "title": "부산하수구막힘 세탁기 탈수 때 세탁실 바닥이 젖는 이유",
-              "url": "https://m.blog.naver.com/happy1212554/224536365999",
-              "in_recent30": true
-            },
-            {
               "rank": 2,
-              "post_id": "224536363823",
-              "title": "부산하수구막힘 오래 비운 욕실에서 하수구 냄새가 날 때",
-              "url": "https://m.blog.naver.com/happy1212554/224536363823",
-              "in_recent30": true
+              "post_id": "224536344056",
+              "title": "부산하수구막힘 커피 찌꺼기와 미세한 음식물 관리법",
+              "url": "https://m.blog.naver.com/happy1212554/224536344056"
             }
           ]
         }
