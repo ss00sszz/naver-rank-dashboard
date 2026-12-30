@@ -1,0 +1,274 @@
+{
+  "name": "월보장",
+  "updated_at": "2026-12-29 23:34",
+  "source": "pickle-mini-app:1f01c7df-913a-42be-a196-a318d91af017",
+  "channels": [
+    {
+      "id": 2,
+      "label": "부동산이야기",
+      "type": "cafe",
+      "slug": "zoz555",
+      "url": "https://cafe.naver.com/zoz555",
+      "recent_count": 0
+    },
+    {
+      "id": 3,
+      "label": "자영업자 경제 이야기",
+      "type": "cafe",
+      "slug": "greengrvlr",
+      "url": "https://cafe.naver.com/greengrvlr",
+      "recent_count": 0
+    },
+    {
+      "id": 4,
+      "label": "생활의 인테리어",
+      "type": "cafe",
+      "slug": "sdw3651",
+      "url": "https://cafe.naver.com/sdw3651",
+      "recent_count": 0
+    },
+    {
+      "id": 1,
+      "label": "이웃블",
+      "type": "blog",
+      "slug": "happy1212554",
+      "url": "https://blog.naver.com/happy1212554",
+      "recent_count": 11
+    },
+    {
+      "id": 5,
+      "label": "알지씨",
+      "type": "blog",
+      "slug": "rgc0622",
+      "url": "https://blog.naver.com/rgc0622",
+      "recent_count": 30
+    },
+    {
+      "id": 7,
+      "label": "해진",
+      "type": "blog",
+      "slug": "haejininvest",
+      "url": "https://blog.naver.com/haejininvest",
+      "recent_count": 20
+    },
+    {
+      "id": 8,
+      "label": "스틸",
+      "type": "blog",
+      "slug": "steal1-",
+      "url": "https://blog.naver.com/steal1-",
+      "recent_count": 21
+    }
+  ],
+  "keywords": [
+    {
+      "id": 10,
+      "keyword": "군산누수",
+      "checked_at": "2026-12-29 23:32",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 3,
+          "label": "자영업자 경제 이야기",
+          "kind": "cafe",
+          "slug": "greengrvlr",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 4,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "keyword": "익산누수",
+      "checked_at": "2026-12-29 23:32",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 3,
+          "label": "자영업자 경제 이야기",
+          "kind": "cafe",
+          "slug": "greengrvlr",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 4,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "keyword": "전주누수",
+      "checked_at": "2026-12-29 23:32",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 3,
+          "label": "자영업자 경제 이야기",
+          "kind": "cafe",
+          "slug": "greengrvlr",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "해진",
+          "kind": "blog",
+          "slug": "haejininvest",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 4,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "keyword": "부산누수",
+      "checked_at": "2026-12-29 23:32",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 3,
+          "label": "자영업자 경제 이야기",
+          "kind": "cafe",
+          "slug": "greengrvlr",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "keyword": "김해누수",
+      "checked_at": "2026-12-29 23:32",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 3,
+          "label": "자영업자 경제 이야기",
+          "kind": "cafe",
+          "slug": "greengrvlr",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "keyword": "익산하수구막힘",
+      "checked_at": "2026-12-29 23:34",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "스틸",
+          "kind": "blog",
+          "slug": "steal1-",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "keyword": "군산하수구막힘",
+      "checked_at": "2026-12-29 23:34",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "스틸",
+          "kind": "blog",
+          "slug": "steal1-",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "keyword": "전주하수구막힘",
+      "checked_at": "2026-12-29 23:34",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "스틸",
+          "kind": "blog",
+          "slug": "steal1-",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "keyword": "김해하수구막힘",
+      "checked_at": "2026-12-29 23:34",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 4,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "keyword": "부산하수구막힘",
+      "checked_at": "2026-12-29 23:34",
+      "total": null,
+      "hits": []
+    }
+  ]
+}

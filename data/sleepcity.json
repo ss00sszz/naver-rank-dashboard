@@ -1,0 +1,2841 @@
+{
+  "name": "슬립시티",
+  "updated_at": "2026-12-29 23:23",
+  "source": "pickle-mini-app:977cbc75-0bc1-4b83-85ea-ee0f06213d45",
+  "channels": [
+    {
+      "id": 7,
+      "label": "생활의 인테리어",
+      "type": "cafe",
+      "slug": "sdw3651",
+      "url": "https://cafe.naver.com/sdw3651",
+      "recent_count": 0
+    },
+    {
+      "id": 8,
+      "label": "슬립시티카페",
+      "type": "cafe",
+      "slug": "qhsghtjsals",
+      "url": "https://cafe.naver.com/qhsghtjsals",
+      "recent_count": 0
+    },
+    {
+      "id": 1,
+      "label": "슬립시티 블로그",
+      "type": "blog",
+      "slug": "hueartdesign",
+      "url": "https://blog.naver.com/hueartdesign",
+      "recent_count": 30
+    },
+    {
+      "id": 2,
+      "label": "해진 블로그",
+      "type": "blog",
+      "slug": "haejininvest",
+      "url": "https://blog.naver.com/haejininvest",
+      "recent_count": 20
+    },
+    {
+      "id": 3,
+      "label": "스틸 블로그",
+      "type": "blog",
+      "slug": "steal1-",
+      "url": "https://blog.naver.com/steal1-",
+      "recent_count": 21
+    },
+    {
+      "id": 4,
+      "label": "알지씨 블로그",
+      "type": "blog",
+      "slug": "rgc0622",
+      "url": "https://blog.naver.com/rgc0622",
+      "recent_count": 30
+    },
+    {
+      "id": 5,
+      "label": "호프침대",
+      "type": "blog",
+      "slug": "hopebedofficial",
+      "url": "https://blog.naver.com/hopebedofficial",
+      "recent_count": 3
+    },
+    {
+      "id": 6,
+      "label": "대하",
+      "type": "blog",
+      "slug": "mscycyzy1",
+      "url": "https://blog.naver.com/mscycyzy1",
+      "recent_count": 22
+    }
+  ],
+  "keywords": [
+    {
+      "id": 136,
+      "keyword": "진주침대",
+      "checked_at": "2026-12-29 23:23",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "keyword": "창원침대",
+      "checked_at": "2026-12-29 23:23",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "keyword": "김해침대",
+      "checked_at": "2026-12-29 23:23",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 9,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "keyword": "양산침대",
+      "checked_at": "2026-12-29 23:23",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "keyword": "울산침대",
+      "checked_at": "2026-12-29 23:23",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "keyword": "김천침대",
+      "checked_at": "2026-12-29 23:23",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "keyword": "포항침대",
+      "checked_at": "2026-12-29 23:23",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "keyword": "경주침대",
+      "checked_at": "2026-12-29 23:22",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "keyword": "구미침대",
+      "checked_at": "2026-12-29 23:22",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "keyword": "경산침대",
+      "checked_at": "2026-12-29 23:22",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 10,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "keyword": "광주침대",
+      "checked_at": "2026-12-29 23:20",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "keyword": "익산침대",
+      "checked_at": "2026-12-29 23:20",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 124,
+      "keyword": "전주침대",
+      "checked_at": "2026-12-29 23:20",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "keyword": "군산침대",
+      "checked_at": "2026-12-29 23:20",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 122,
+      "keyword": "충주침대",
+      "checked_at": "2026-12-29 23:21",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "keyword": "세종침대",
+      "checked_at": "2026-12-29 23:20",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 3,
+          "label": "스틸 블로그",
+          "kind": "blog",
+          "slug": "steal1-",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "keyword": "청주침대",
+      "checked_at": "2026-12-29 23:20",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 3,
+          "label": "스틸 블로그",
+          "kind": "blog",
+          "slug": "steal1-",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 2,
+          "label": "해진 블로그",
+          "kind": "blog",
+          "slug": "haejininvest",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "keyword": "송도침대",
+      "checked_at": "2026-12-29 23:20",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "keyword": "청라침대",
+      "checked_at": "2026-12-29 23:20",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "keyword": "시흥침대",
+      "checked_at": "2026-12-29 23:20",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "keyword": "광명침대",
+      "checked_at": "2026-12-29 23:19",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "keyword": "부천침대",
+      "checked_at": "2026-12-29 23:19",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 2,
+          "label": "해진 블로그",
+          "kind": "blog",
+          "slug": "haejininvest",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "keyword": "김포침대",
+      "checked_at": "2026-12-29 23:19",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 113,
+      "keyword": "안양침대",
+      "checked_at": "2026-12-29 23:19",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 12,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "keyword": "안성침대",
+      "checked_at": "2026-12-29 23:19",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "keyword": "화성침대",
+      "checked_at": "2026-12-29 23:19",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "keyword": "동탄침대",
+      "checked_at": "2026-12-29 23:19",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 10,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "keyword": "수원침대",
+      "checked_at": "2026-12-29 23:19",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 108,
+      "keyword": "분당침대",
+      "checked_at": "2026-12-29 23:18",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 107,
+      "keyword": "성남침대",
+      "checked_at": "2026-12-29 23:18",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 11,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "keyword": "남양주침대",
+      "checked_at": "2026-12-29 23:18",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "keyword": "양주소풍가구단지",
+      "checked_at": "2026-12-29 23:18",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "keyword": "포천침대",
+      "checked_at": "2026-12-29 23:17",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 103,
+      "keyword": "파주침대",
+      "checked_at": "2026-12-29 23:17",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 6,
+          "label": "대하",
+          "kind": "blog",
+          "slug": "mscycyzy1",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "keyword": "고양침대",
+      "checked_at": "2026-12-29 23:17",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "keyword": "대전침대",
+      "checked_at": "2026-12-29 23:17",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 3,
+          "label": "스틸 블로그",
+          "kind": "blog",
+          "slug": "steal1-",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "keyword": "천안침대",
+      "checked_at": "2026-12-29 23:17",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 2,
+          "label": "해진 블로그",
+          "kind": "blog",
+          "slug": "haejininvest",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "keyword": "부산침대",
+      "checked_at": "2026-12-29 23:16",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "keyword": "용인침대",
+      "checked_at": "2026-12-29 23:16",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "keyword": "대구침대",
+      "checked_at": "2026-12-29 23:16",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 9,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "keyword": "하남침대",
+      "checked_at": "2026-12-29 23:15",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "keyword": "인천침대",
+      "checked_at": "2026-12-29 23:15",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 14,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "keyword": "일산침대",
+      "checked_at": "2026-12-29 23:14",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 4,
+          "label": "알지씨 블로그",
+          "kind": "blog",
+          "slug": "rgc0622",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 2,
+          "label": "해진 블로그",
+          "kind": "blog",
+          "slug": "haejininvest",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "keyword": "이스턴킹매트리스",
+      "checked_at": "2026-12-29 23:12",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "keyword": "이스턴킹침대",
+      "checked_at": "2026-12-29 23:11",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "keyword": "더블매트리스",
+      "checked_at": "2026-12-29 23:11",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "keyword": "더블침대",
+      "checked_at": "2026-12-29 23:11",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "keyword": "킹사이즈매트리스",
+      "checked_at": "2026-12-29 23:11",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "keyword": "킹사이즈침대",
+      "checked_at": "2026-12-29 23:11",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 9,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "keyword": "퀸사이즈매트리스",
+      "checked_at": "2026-12-29 23:11",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "keyword": "퀸사이즈침대",
+      "checked_at": "2026-12-29 23:11",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 11,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "keyword": "슈퍼싱글매트리스",
+      "checked_at": "2026-12-29 23:11",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "keyword": "슈퍼싱글침대",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "keyword": "이스턴킹침대프레임",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "keyword": "라지킹침대프레임",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "keyword": "슈퍼싱글침대프레임",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 80,
+      "keyword": "킹침대프레임",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "keyword": "퀸침대프레임",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 78,
+      "keyword": "트윈침대프레임",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "keyword": "수납침대프레임",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "keyword": "평상형 침대프레임",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "keyword": "가죽침대프레임",
+      "checked_at": "2026-12-29 23:10",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 74,
+      "keyword": "패브릭침대프레임",
+      "checked_at": "2026-12-29 23:08",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "keyword": "원목침대프레임",
+      "checked_at": "2026-12-29 23:07",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 16,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "keyword": "스프링에어 매트리스",
+      "checked_at": "2026-12-29 23:06",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "keyword": "브랜트우드홈",
+      "checked_at": "2026-12-29 23:06",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "keyword": "스턴스앤포스터",
+      "checked_at": "2026-12-29 23:06",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "keyword": "미국 매트리스",
+      "checked_at": "2026-12-29 23:06",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "keyword": "템퍼 매트리스",
+      "checked_at": "2026-12-29 23:06",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "keyword": "씰리 매트리스",
+      "checked_at": "2026-12-29 23:05",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "keyword": "템퍼 침대",
+      "checked_at": "2026-12-29 23:05",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "keyword": "씰리 침대",
+      "checked_at": "2026-12-29 23:05",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 64,
+      "keyword": "미국 침대",
+      "checked_at": "2026-12-29 23:05",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 9,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "keyword": "슬라이딩 트윈 침대",
+      "checked_at": "2026-12-29 23:05",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "keyword": "수면 매트리스",
+      "checked_at": "2026-12-29 23:05",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 61,
+      "keyword": "수면 침대",
+      "checked_at": "2026-12-29 23:05",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 60,
+      "keyword": "슬라이딩 매트리스",
+      "checked_at": "2026-12-29 23:05",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 12,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "keyword": "슬라이딩 침대",
+      "checked_at": "2026-12-29 23:04",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "keyword": "트윈 침대",
+      "checked_at": "2026-12-29 23:01",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 15,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "keyword": "트윈 베드",
+      "checked_at": "2026-12-29 23:01",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 12,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "keyword": "트윈 모션 베드",
+      "checked_at": "2026-12-29 23:01",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "keyword": "모션 베드",
+      "checked_at": "2026-12-29 23:04",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "keyword": "모션 침대",
+      "checked_at": "2026-12-29 23:01",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "keyword": "호텔식 침대",
+      "checked_at": "2026-12-29 23:01",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 9,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "keyword": "호텔 매트리스",
+      "checked_at": "2026-12-29 23:01",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 5,
+          "label": "호프침대",
+          "kind": "blog",
+          "slug": "hopebedofficial",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "keyword": "호텔 침대",
+      "checked_at": "2026-12-29 23:00",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "keyword": "신혼부부 매트리스",
+      "checked_at": "2026-12-29 23:00",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 49,
+      "keyword": "신혼매트리스",
+      "checked_at": "2026-12-29 23:00",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 13,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "keyword": "부부침대",
+      "checked_at": "2026-12-29 23:00",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "keyword": "혼수침대",
+      "checked_at": "2026-12-29 23:00",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 9,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "keyword": "신혼부부침대",
+      "checked_at": "2026-12-29 23:00",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 45,
+      "keyword": "신혼침대",
+      "checked_at": "2026-12-29 23:00",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 11,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 13,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "keyword": "진주가구단지",
+      "checked_at": "2026-12-29 22:59",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "keyword": "창원가구단지",
+      "checked_at": "2026-12-29 22:59",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 42,
+      "keyword": "김해가구단지",
+      "checked_at": "2026-12-29 22:59",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 41,
+      "keyword": "양산가구단지",
+      "checked_at": "2026-12-29 22:59",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "keyword": "울산가구단지",
+      "checked_at": "2026-12-29 22:59",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "keyword": "김천가구단지",
+      "checked_at": "2026-12-29 22:59",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 38,
+      "keyword": "포항가구단지",
+      "checked_at": "2026-12-29 22:59",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 2,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "keyword": "경주가구단지",
+      "checked_at": "2026-12-29 22:59",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "keyword": "구미가구단지",
+      "checked_at": "2026-12-29 22:58",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "keyword": "경산가구단지",
+      "checked_at": "2026-12-29 22:58",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "keyword": "광주가구단지",
+      "checked_at": "2026-12-29 22:56",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "keyword": "익산가구단지",
+      "checked_at": "2026-12-29 22:56",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 32,
+      "keyword": "전주가구단지",
+      "checked_at": "2026-12-29 22:56",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 31,
+      "keyword": "군산가구단지",
+      "checked_at": "2026-12-29 22:55",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "keyword": "충주가구단지",
+      "checked_at": "2026-12-29 22:55",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 29,
+      "keyword": "세종가구단지",
+      "checked_at": "2026-12-29 22:55",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 3,
+          "label": "스틸 블로그",
+          "kind": "blog",
+          "slug": "steal1-",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 2,
+          "label": "해진 블로그",
+          "kind": "blog",
+          "slug": "haejininvest",
+          "rank": 9,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "keyword": "청주가구단지",
+      "checked_at": "2026-12-29 22:55",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 27,
+      "keyword": "송도가구단지",
+      "checked_at": "2026-12-29 22:55",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "keyword": "청라가구단지",
+      "checked_at": "2026-12-29 22:55",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "keyword": "시흥가구단지",
+      "checked_at": "2026-12-29 22:55",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 24,
+      "keyword": "광명가구단지",
+      "checked_at": "2026-12-29 22:54",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "keyword": "부천가구단지",
+      "checked_at": "2026-12-29 22:54",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 2,
+          "label": "해진 블로그",
+          "kind": "blog",
+          "slug": "haejininvest",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 7,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "keyword": "김포가구단지",
+      "checked_at": "2026-12-29 22:54",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 21,
+      "keyword": "안양가구단지",
+      "checked_at": "2026-12-29 23:19",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 20,
+      "keyword": "안성가구단지",
+      "checked_at": "2026-12-29 22:54",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "keyword": "화성가구단지",
+      "checked_at": "2026-12-29 22:54",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 18,
+      "keyword": "동탄가구단지",
+      "checked_at": "2026-12-29 22:54",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "keyword": "수원가구단지",
+      "checked_at": "2026-12-29 22:53",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 16,
+      "keyword": "경기도광주가구단지",
+      "checked_at": "2026-12-29 22:53",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "keyword": "분당가구단지",
+      "checked_at": "2026-12-29 22:53",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "keyword": "성남가구단지",
+      "checked_at": "2026-12-29 22:53",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "keyword": "남양주가구단지",
+      "checked_at": "2026-12-29 22:53",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 12,
+      "keyword": "양주가구단지",
+      "checked_at": "2026-12-29 22:52",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 11,
+      "keyword": "포천가구단지",
+      "checked_at": "2026-12-29 22:52",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 9,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "keyword": "파주가구단지",
+      "checked_at": "2026-12-29 22:52",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 6,
+          "label": "대하",
+          "kind": "blog",
+          "slug": "mscycyzy1",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "keyword": "고양가구단지",
+      "checked_at": "2026-12-29 22:52",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 8,
+          "label": "슬립시티카페",
+          "kind": "cafe",
+          "slug": "qhsghtjsals",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "keyword": "대전가구단지",
+      "checked_at": "2026-12-29 22:51",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 7,
+      "keyword": "하남가구단지",
+      "checked_at": "2026-12-29 22:51",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 3,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "keyword": "용인가구단지",
+      "checked_at": "2026-12-29 22:51",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 7,
+          "label": "생활의 인테리어",
+          "kind": "cafe",
+          "slug": "sdw3651",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "keyword": "인천가구단지",
+      "checked_at": "2026-12-29 22:50",
+      "total": null,
+      "hits": []
+    },
+    {
+      "id": 4,
+      "keyword": "천안가구단지",
+      "checked_at": "2026-12-29 22:50",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 5,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        },
+        {
+          "channel_id": 2,
+          "label": "해진 블로그",
+          "kind": "blog",
+          "slug": "haejininvest",
+          "rank": 8,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "keyword": "대구가구단지",
+      "checked_at": "2026-12-29 22:50",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 1,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "keyword": "일산가구단지",
+      "checked_at": "2026-12-29 22:50",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 2,
+          "label": "해진 블로그",
+          "kind": "blog",
+          "slug": "haejininvest",
+          "rank": 6,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "keyword": "부산가구단지",
+      "checked_at": "2026-12-29 22:45",
+      "total": null,
+      "hits": [
+        {
+          "channel_id": 1,
+          "label": "슬립시티 블로그",
+          "kind": "blog",
+          "slug": "hueartdesign",
+          "rank": 4,
+          "title": "",
+          "url": "",
+          "in_recent30": null
+        }
+      ]
+    }
+  ]
+}

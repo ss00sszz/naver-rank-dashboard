@@ -1,0 +1,10 @@
+{
+  "target": "all",
+  "interval": 2.5,
+  "max_consecutive_failures": 3,
+  "sync_channels": true,
+  "sync_interval": 1.0,
+  "max_integrated_items": 40,
+  "max_recent_posts": 30,
+  "auto_git_push": false
+}
